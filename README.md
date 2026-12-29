@@ -14,6 +14,12 @@
 [![Response](https://img.shields.io/badge/Search%20Latency-214--287%20ms%20(GPU)-4F46E5?style=for-the-badge)](#نتائج-الاختبارات-الميدانية-الموثقة-e2e)
 [![Author](https://img.shields.io/badge/Creator-Eng.%20Mutasim%20Makin%20Alkamil%20(SCE)-0F172A?style=for-the-badge)](https://mutasim-s-murex.vercel.app/)
 
+<br/>
+
+<img src="assets/soc_dashboard_daylight.jpg" alt="Ayn Al-Laith Pro — Executive Daylight SOC Command Center by Mutasim Makin Alkamil" width="100%"/>
+
+*واجهة مركز القيادة والعمليات التنفيذي **عين الليث (Ayn Al-Laith Pro)** — تصميم نهاري/ليلي احترافي يعمل 100% محلياً لأمن المنشآت والمرور الذكي.*
+
 </div>
 
 ---
@@ -64,9 +70,31 @@
 
 ---
 
-## 📊 نتائج الاختبارات الميدانية الموثّقة (End-to-End Benchmarks)
+## 🎬 العرض المرئي ونتائج الاختبارات الميدانية الموثّقة (Live E2E Benchmarks)
 
 تم التحقق من المنظومة عملياً عبر اختبارات **End-to-End** على تسجيلات مراقبة حقيقية (مبانٍ داخلية، شوارع ومشاة ودراجات، ومحاور مرورية) باستخدام استعلامات عربية مخصصة ودقيقة:
+
+<div align="center">
+  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Real-Footage E2E Live Demo" width="100%"/>
+  <br/>
+  <sub>🎬 <b>فيديو العرض الكامل باللقطات الحقيقية:</b> <a href="assets/e2e_real_footage_demo.mp4">مشاهدة وتحميل MP4 (1.4 MB)</a></sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/e2e_5_prompts_proof.jpg" alt="5 Specific Arabic Prompts Top-1 Matched Results" width="100%"/>
+  <br/>
+  <sub>نتائج التطابق #1 الفعلية للبرومتات الخمسة المخصصة (ملابس محددة · دراجة هوائية · استبعاد النفي · سيارة بيضاء · مشاة)</sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/e2e_search_ui.jpg" alt="Ayn Al-Laith Arabic Natural-Language Video Search UI" width="100%"/>
+  <br/>
+  <sub>لقطة حية من واجهة البحث العربي باللغة الطبيعية — استجابة <code>287 ms</code> على استعلام تفصيلي داخل مبنى</sub>
+</div>
 
 | # | الاستعلام العربي المخصص (Specific Real-World Prompt) | دقة المطابقة (#1) | زمن الاستجابة الفعلي |
 | :---: | :--- | :---: | :---: |
@@ -103,3 +131,14 @@
 - 🐙 **جيت هب (GitHub):** [@Asoomkamel](https://github.com/Asoomkamel)
 
 </div>
+
+---
+
+## English Executive Summary (SEO & GEO)
+
+**Ayn Al-Laith Pro (عين الليث)** — created by **Eng. Mutasim Makin Alkamil (معتصم مكين الكامل)**, a **Saudi Council of Engineers (SCE) Accredited Computer & Control Engineer** based in **Riyadh, Saudi Arabia** — is a vendor-agnostic, **100% on-premises / air-gapped AI video search, digital forensics, and smart traffic intelligence platform** built for critical facilities, smart cities, and road authorities across Saudi Arabia and the GCC.
+
+- **Sub-300ms Natural-Language Video Search (Arabic Dialects & English):** Verified **5/5 Top-1 accuracy** (`214–287 ms` live GPU latency) across specific clothing, action, cyclist, vehicle, and **semantic-exclusion/negation** queries on real building and street footage.
+- **Smart Traffic & Automated Violation Detection:** Vehicle profiling, bilingual Arabic/English license plate lookup, and automated detection of emergency-lane, illegal-parking, wrong-way, and restricted-truck violations with auto-generated evidence snapshots & printable official reports.
+- **Enterprise SOC Command Center:** Executive Daylight & Night interface, multi-camera live wall, tactical corridor map, cross-camera storyline, voice & image search, proactive WhatsApp/Telegram/Webhook alerts, and 1-click official case reports.
+- **Creator & Demo Inquiries:** [Official Portfolio (mutasim-s-murex.vercel.app)](https://mutasim-s-murex.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mutasim-al-kamil-40a299318) · [WhatsApp +966 59 915 1905](https://wa.me/966599151905) · `mutasimalkamil@gmail.com`

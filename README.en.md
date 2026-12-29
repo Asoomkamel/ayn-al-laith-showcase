@@ -12,6 +12,10 @@
 [![Response](https://img.shields.io/badge/Search%20Latency-214--287%20ms%20(GPU)-4F46E5?style=for-the-badge)](#verified-real-world-e2e-benchmarks)
 [![Author](https://img.shields.io/badge/Creator-Eng.%20Mutasim%20Makin%20Alkamil%20(SCE)-0F172A?style=for-the-badge)](https://mutasim-s-murex.vercel.app/)
 
+<br/>
+
+<img src="assets/soc_dashboard_daylight.jpg" alt="Ayn Al-Laith Pro Executive Daylight SOC Command Center" width="100%"/>
+
 </div>
 
 ---
@@ -32,7 +36,25 @@ Security and traffic teams face thousands of hours of unindexed surveillance vid
 - **Enterprise SOC Command Center & Digital Forensics:** Executive Daylight & Night command interface featuring a multi-camera live wall, interactive tactical corridor map, cross-camera target storyline, interactive timeline dock, AI visual scene Q&A, evidence basket, clip export, and 1-click official case reports.
 - **Proactive Prompt-to-Alert & Governance:** Convert natural-language descriptions into live monitoring rules with instant notifications (WhatsApp, Telegram, Webhooks) and full security audit trails.
 
-## Verified Real-World E2E Benchmarks
+## Verified Real-World E2E Benchmarks & Live Demos
+
+<div align="center">
+  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Real-Footage E2E Live Demo" width="100%"/>
+  <br/>
+  <sub>🎬 <b>Full Real-Footage E2E Demo:</b> <a href="assets/e2e_real_footage_demo.mp4">Watch / Download MP4 (1.4 MB)</a></sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/e2e_5_prompts_proof.jpg" alt="5 Specific Prompts Top-1 Matched Results" width="100%"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/e2e_search_ui.jpg" alt="Ayn Al-Laith Natural-Language Video Search UI" width="100%"/>
+</div>
 
 Validated end-to-end on real indoor building, street/pedestrian/cyclist, and traffic surveillance footage on local GPU hardware:
 - **5 / 5 Top-1 accuracy** across specific attribute, action, and semantic-negation Arabic queries.
