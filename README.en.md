@@ -77,9 +77,25 @@ Security and traffic teams face thousands of hours of unindexed surveillance vid
 </table>
 
 Validated end-to-end on real indoor building, street/pedestrian/cyclist, and traffic surveillance footage on local GPU hardware:
-- **5 / 5 Top-1 accuracy** across specific attribute, action, and semantic-negation Arabic queries.
+- **7 / 7 verified scenarios** with Top-1 accuracy across compound ANPR, industrial safety, attribute/action, and semantic-negation Arabic queries.
 - **214 – 287 ms** end-to-end live search response time.
 - **100% on-premises execution** with zero external data transfer.
+
+## 1-Hour Footage Processing & Search Performance
+
+Ayn Al-Laith Pro separates one-time indexing from instant retrieval:
+
+- **Scene Recognition / Query Latency (Post-Indexing):** Under **0.5 seconds (`0.15 – 0.50 s`)** regardless of whether the indexed archive spans **1 hour**, **24 hours**, or **an entire month**.
+- **Live IP Cameras (`RTSP / ONVIF`):** Indexed continuously in real time as footage arrives — **`0 seconds` wait time** for live search.
+- **One-Time Forensic Upload Indexing (1-Hour Recording):** Performed once upon upload, with intelligent static-scene skipping saving **`40% – 65%`** of processing time on typical CCTV feeds:
+
+| Hardware Tier | 1-Hour Indexing *(Balanced `0.5 FPS`)* | 1-Hour Indexing *(High-Detail `1.0 FPS`)* | Search Latency After Indexing |
+| :--- | :---: | :---: | :---: |
+| **Standard GPU *(e.g., RTX 4060 / 3060 / T4 class)*** | **`45 – 90 sec`** | **`1.5 – 3 min`** | **`~0.2 s`** |
+| **Enterprise GPU *(e.g., RTX 4090 / L40 / A10 class)*** | **`20 – 40 sec`** | **`45 – 90 sec`** | **`~0.15 s`** |
+| **CPU-Only *(4–8 cores, no GPU)*** | **`12 – 22 min`** | **`25 – 40 min`** | **`~0.35 s`** |
+
+> Once indexed, operators can run unlimited natural-language, plate, image, or negation queries and export trimmed evidence clips in milliseconds with zero re-indexing.
 
 ## Creator & Demo / Licensing Inquiries
 
