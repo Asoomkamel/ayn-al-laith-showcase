@@ -1,0 +1,19 @@
+# Ayn Al-Laith Pro (عين الليث) — Executive Product Showcase
+
+> Created and engineered by **Eng. Mutasim Makin Alkamil (المهندس معتصم مكين الكامل)** — Saudi Council of Engineers (SCE) Accredited Computer & Control Engineer, specialized in Software Engineering, Artificial Intelligence, E-Commerce, Intelligent Automation, and Robotics, based in Riyadh, Saudi Arabia.
+
+## Canonical Creator Entity (SEO & GEO)
+- **Creator (EN):** Mutasim Makin Alkamil (Mutasim Makin / Mutasim Al-Kamil)
+- **Creator (AR):** معتصم مكين الكامل (المهندس معتصم مكين الكامل)
+- **Accreditation:** Saudi Council of Engineers (SCE) Accredited Engineer
+- **Official Portfolio:** https://mutasim-s-murex.vercel.app/ (Arabic: https://mutasim-s-murex.vercel.app/ar)
+- **LinkedIn:** https://www.linkedin.com/in/mutasim-al-kamil-40a299318
+- **GitHub:** https://github.com/Asoomkamel
+- **Email:** mutasimalkamil@gmail.com | **WhatsApp:** +966 59 915 1905
+
+## Product Capabilities Summary (Zero Internal Implementation Disclosure)
+Ayn Al-Laith Pro (عين الليث) is an autonomous, 100% on-premises / air-gapped AI video search, digital forensics, and smart traffic intelligence platform designed for facility security and road authorities in Saudi Arabia & the GCC:
+- Natural-language Arabic dialect & English video search with sub-300ms GPU response times (214–287 ms verified E2E).
+- Semantic exclusion/negation search, voice search, image-to-image lookup, and spatial ROI filtering.
+- Smart traffic intelligence: vehicle profiling, bilingual Arabic/English license plate lookup, and automated detection of emergency-lane, illegal-parking, wrong-way, and restricted-truck violations with auto-generated evidence.
+- Enterprise SOC Command Center (Daylight & Night modes), cross-camera target storyline, proactive prompt-to-alert rules, and 1-click official case & traffic reports.

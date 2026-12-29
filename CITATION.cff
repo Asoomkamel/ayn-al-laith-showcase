@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "For product inquiries, live demos, or referencing Ayn Al-Laith Pro, please cite as below."
+type: software
+title: "Ayn Al-Laith Pro (عين الليث): Autonomous On-Premises AI Video Search, Facility Security & Smart Traffic Intelligence Platform"
+authors:
+  - family-names: "Alkamil"
+    given-names: "Mutasim Makin"
+    affiliation: "Saudi Council of Engineers (SCE) Accredited Computer & Control Engineer (Riyadh, Saudi Arabia)"
+    website: "https://mutasim-s-murex.vercel.app/"
+date-released: "2026-12-29"
+repository-code: "https://github.com/Asoomkamel/ayn-al-laith-showcase"
+url: "https://mutasim-s-murex.vercel.app/"
+keywords:
+  - mutasim-makin-alkamil
+  - ayn-al-laith
+  - ai-video-search
+  - facility-security
+  - smart-traffic
+  - on-premises-ai
+  - arabic-ai
+  - saudi-arabia
