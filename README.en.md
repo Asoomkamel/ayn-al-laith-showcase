@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="assets/soc_dashboard_daylight.jpg" alt="Ayn Al-Laith Pro Executive Daylight SOC Command Center" width="100%"/>
+<img src="assets/soc_command_center_daylight.jpg" alt="Ayn Al-Laith Pro Executive Daylight SOC Command Center" width="100%"/>
 
 </div>
 
@@ -36,24 +36,53 @@ Security and traffic teams face thousands of hours of unindexed surveillance vid
 - **Enterprise SOC Command Center & Digital Forensics:** Executive Daylight & Night command interface featuring a multi-camera live wall, interactive tactical corridor map, cross-camera target storyline, interactive timeline dock, AI visual scene Q&A, evidence basket, clip export, and 1-click official case reports.
 - **Proactive Prompt-to-Alert & Governance:** Convert natural-language descriptions into live monitoring rules with instant notifications (WhatsApp, Telegram, Webhooks) and full security audit trails.
 
-## Verified Real-World E2E Benchmarks & Live Demos
+## Verified Real-World E2E Benchmarks & Full Live Dashboard Screencast
 
 <div align="center">
-  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Real-Footage E2E Live Demo" width="100%"/>
+  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Full Live Dashboard E2E Screencast" width="100%"/>
   <br/>
-  <sub>🎬 <b>Full Real-Footage E2E Demo:</b> <a href="assets/e2e_real_footage_demo.mp4">Watch / Download MP4 (1.4 MB)</a></sub>
+  <sub>🎬 <b>Full-Length Live Dashboard Screencast (43s · HD 1440×900 · Live Arabic Prompts + Evidence Player + Smart Traffic Violations):</b> <a href="assets/ayn_al_laith_full_e2e_demo.mp4">Watch / Download Full MP4 (1.3 MB)</a></sub>
+</div>
+
+<br/>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/live_prompt_corridor_match.jpg" alt="Live Specific Prompt Match — Building Corridor" width="100%"/>
+      <br/>
+      <sub><b>Specific Prompt #1:</b> Woman in black top &amp; grey skirt in corridor → <b>Top-1 Hit (00:03 · 287 ms)</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/live_prompt_negation_match.jpg" alt="Live Semantic Negation Match — Red car NOT white" width="100%"/>
+      <br/>
+      <sub><b>Semantic Negation #2:</b> Red car NOT white on road → <b>Top-1 Hit (00:17 · 214 ms)</b></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Smart Traffic Profiling & Automated Violation Detection E2E
+
+<div align="center">
+  <img src="assets/traffic_overview_dashboard.jpg" alt="Ayn Al-Laith Smart Traffic Overview Dashboard" width="100%"/>
+  <br/>
+  <sub>Live Traffic Dashboard: <b>30 profiled vehicles</b> (Sedan 60%, Bike/Moto 27%, SUV 10%, Bus 3%) &amp; <b>15 automated violations</b></sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/traffic_violations_evidence.jpg" alt="Ayn Al-Laith Automated Traffic Violations Evidence" width="100%"/>
+  <br/>
+  <sub>Automated <b>Emergency-Lane Violations</b> with annotated evidence snapshots, vehicle class/color tags &amp; audit approval controls</sub>
 </div>
 
 <br/>
 
 <div align="center">
   <img src="assets/e2e_5_prompts_proof.jpg" alt="5 Specific Prompts Top-1 Matched Results" width="100%"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/e2e_search_ui.jpg" alt="Ayn Al-Laith Natural-Language Video Search UI" width="100%"/>
 </div>
 
 Validated end-to-end on real indoor building, street/pedestrian/cyclist, and traffic surveillance footage on local GPU hardware:

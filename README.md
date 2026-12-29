@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="assets/soc_dashboard_daylight.jpg" alt="Ayn Al-Laith Pro — Executive Daylight SOC Command Center by Mutasim Makin Alkamil" width="100%"/>
+<img src="assets/soc_command_center_daylight.jpg" alt="Ayn Al-Laith Pro — Executive Daylight SOC Command Center by Mutasim Makin Alkamil" width="100%"/>
 
 *واجهة مركز القيادة والعمليات التنفيذي **عين الليث (Ayn Al-Laith Pro)** — تصميم نهاري/ليلي احترافي يعمل 100% محلياً لأمن المنشآت والمرور الذكي.*
 
@@ -70,30 +70,61 @@
 
 ---
 
-## 🎬 العرض المرئي ونتائج الاختبارات الميدانية الموثّقة (Live E2E Benchmarks)
+## 🎬 العرض الحي الكامل للداشبورد ونتائج الاختبارات الميدانية الموثّقة (Live E2E Benchmarks)
 
-تم التحقق من المنظومة عملياً عبر اختبارات **End-to-End** على تسجيلات مراقبة حقيقية (مبانٍ داخلية، شوارع ومشاة ودراجات، ومحاور مرورية) باستخدام استعلامات عربية مخصصة ودقيقة:
+تم التحقق من المنظومة عملياً عبر اختبارات **End-to-End** حية ومباشرة على تسجيلات مراقبة واقعية (مبانٍ داخلية، شوارع ومشاة ودراجات، ومحاور مرورية) — **مع تصوير حي ومستمر للوحة القيادة (43 ثانية بدقة HD 1440×900)** يوثّق لحظة إدخال الأوامر العربية المخصصة، وظهور النتائج الفورية، وفتح مشغّل الأدلة المرئية على الثانية المطابقة، ثم استعراض لوحة المرور ورصد المخالفات الآلي:
 
 <div align="center">
-  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Real-Footage E2E Live Demo" width="100%"/>
+  <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Full Live Dashboard E2E Walkthrough" width="100%"/>
   <br/>
-  <sub>🎬 <b>فيديو العرض الكامل باللقطات الحقيقية:</b> <a href="assets/e2e_real_footage_demo.mp4">مشاهدة وتحميل MP4 (1.4 MB)</a></sub>
+  <sub>🎬 <b>الفيديو الكامل لتصوير الداشبورد الحي (43 ثانية · HD 1440×900 · إدخال البرومتات + مشغّل الأدلة + المرور والمخالفات):</b> <a href="assets/ayn_al_laith_full_e2e_demo.mp4">مشاهدة وتحميل الفيديو الكامل MP4 (1.3 MB)</a></sub>
 </div>
+
+<br/>
+
+### 🔍 1. اختبارات البحث البصري بالبرومتات العربية المخصصة (مع مشغّل الأدلة الحي)
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/live_prompt_corridor_match.jpg" alt="Live Prompt Match — Woman in black top and grey skirt in building corridor" width="100%"/>
+      <br/>
+      <sub><b>برومت مخصص #1:</b> «امرأة ترتدي بلوزة سوداء وتنورة رمادية تمشي في ممر المبنى» ← <b>إصابة #1 (00:03 · 287 ms)</b></sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/live_prompt_negation_match.jpg" alt="Live Semantic Negation Match — Red car NOT white on road" width="100%"/>
+      <br/>
+      <sub><b>برومت النفي الدلالي #2:</b> «سيارة حمراء ليست بيضاء تمر في الطريق» ← <b>إصابة #1 (00:17 · 214 ms — استبعاد تام للسيارات البيضاء)</b></sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
 <div align="center">
   <img src="assets/e2e_5_prompts_proof.jpg" alt="5 Specific Arabic Prompts Top-1 Matched Results" width="100%"/>
   <br/>
-  <sub>نتائج التطابق #1 الفعلية للبرومتات الخمسة المخصصة (ملابس محددة · دراجة هوائية · استبعاد النفي · سيارة بيضاء · مشاة)</sub>
+  <sub>ملخص إصابات التطابق #1 الفعلية للبرومتات الخمسة المخصصة (ملابس محددة · دراجة هوائية · استبعاد النفي · سيارة بيضاء · مشاة)</sub>
+</div>
+
+<br/>
+
+### 🚦 2. اختبارات المرور الذكي والرصد الآلي للمخالفات (Smart Traffic & Violations E2E)
+
+تم تشغيل اختبار مروري حقيقي متكامل على كاميرات الطرق مع تفعيل مناطق الرصد الجغرافية (مسار الطوارئ وممنوع الوقوف)، وأثبت المحرك **تنميط 30 مركبة تلقائياً** (سيدان 60% · دراجات 27% · SUV 10% · حافلة 3% مع تصنيف الألوان: أبيض، فضي، أحمر، أخضر) و**رصد 15 مخالفة مرورية حقيقية** مع توليد صورة دليل موثّقة ومحدّدة بالإطار الأحمر لكل مخالفة:
+
+<div align="center">
+  <img src="assets/traffic_overview_dashboard.jpg" alt="Ayn Al-Laith Smart Traffic Overview Dashboard — 30 Vehicles and 15 Violations" width="100%"/>
+  <br/>
+  <sub>لوحة ذكاء المرور الحية: <b>30 مركبة مرصودة</b> · <b>15 مخالفة مرورية</b> · توزيع الفئات والألوان وخريطة محاور الطرق</sub>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/e2e_search_ui.jpg" alt="Ayn Al-Laith Arabic Natural-Language Video Search UI" width="100%"/>
+  <img src="assets/traffic_violations_evidence.jpg" alt="Ayn Al-Laith Automated Traffic Violations Evidence — Emergency Lane Detection" width="100%"/>
   <br/>
-  <sub>لقطة حية من واجهة البحث العربي باللغة الطبيعية — استجابة <code>287 ms</code> على استعلام تفصيلي داخل مبنى</sub>
+  <sub>سجل المخالفات المرورية المرصودة آلياً (<b>دخول مسار الطوارئ</b>) مع صور الدليل الموثّقة ونوع ولون المركبة وأزرار الاعتماد والإلغاء</sub>
 </div>
 
 | # | الاستعلام العربي المخصص (Specific Real-World Prompt) | دقة المطابقة (#1) | زمن الاستجابة الفعلي |
