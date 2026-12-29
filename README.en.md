@@ -36,12 +36,27 @@ Security and traffic teams face thousands of hours of unindexed surveillance vid
 - **Enterprise SOC Command Center & Digital Forensics:** Executive Daylight & Night command interface featuring a multi-camera live wall, interactive tactical corridor map, cross-camera target storyline, interactive timeline dock, AI visual scene Q&A, evidence basket, clip export, and 1-click official case reports.
 - **Proactive Prompt-to-Alert & Governance:** Convert natural-language descriptions into live monitoring rules with instant notifications (WhatsApp, Telegram, Webhooks) and full security audit trails.
 
-## Verified Real-World E2E Benchmarks & Full Live Dashboard Screencast
+## Verified Multi-Scenario E2E Suite (4 Live HD Screencasts · 6 Cameras · 926 Semantic Vectors)
 
 <div align="center">
   <img src="assets/e2e_real_footage_demo.gif" alt="Ayn Al-Laith Pro Full Live Dashboard E2E Screencast" width="100%"/>
+</div>
+
+### Live Full-Length HD Dashboard Screencasts (`1440×900`)
+
+| # | Live Dashboard Demonstration | Verified Capabilities | HD Video |
+| :---: | :--- | :--- | :---: |
+| **1** | **Compound Vehicle + Color + License Plate (`ANPR`) Search** | Typing *"Black SUV with license plate 1318RG20 on road"* → **Top-1 `99%` match** + Evidence Player + AI Frame Inspector + direct plate lookup | [🎬 Watch MP4 (33s)](assets/demo_01_anpr_compound_search.mp4) |
+| **2** | **Smart Traffic Violations & Official Printable Report** | **32 profiled vehicles**, **15 automated violations** (`Emergency Lane`) with annotated evidence snapshots + **Printable Traffic Report** | [🎬 Watch MP4](assets/demo_02_traffic_violations_report.mp4) |
+| **3** | **Industrial Safety & Facility Forensics + Case Manager** | Industrial safety prompt (*worker in safety vest & helmet in warehouse*) + indoor corridor prompt + Evidence Basket | [🎬 Watch MP4 (34s)](assets/demo_03_forensic_facility_case.mp4) |
+| **4** | **Executive SOC Command + Semantic Negation Walkthrough** | Continuous 43s live dashboard tour across Arabic prompts, semantic negation & traffic intelligence | [🎬 Watch MP4 (43s)](assets/ayn_al_laith_full_e2e_demo.mp4) |
+
+<br/>
+
+<div align="center">
+  <img src="assets/anpr_plate_1318_search.jpg" alt="Ayn Al-Laith Live ANPR License Plate Search — 1318RG20 Top-1 99%" width="100%"/>
   <br/>
-  <sub>🎬 <b>Full-Length Live Dashboard Screencast (43s · HD 1440×900 · Live Arabic Prompts + Evidence Player + Smart Traffic Violations):</b> <a href="assets/ayn_al_laith_full_e2e_demo.mp4">Watch / Download Full MP4 (1.3 MB)</a></sub>
+  <sub>Live ANPR Plate Search (<code>1318</code> / <code>1318RG20</code>) returning the exact physical license plate at <b>#1 (99% match)</b> across 6 live cameras &amp; 926 semantic vectors</sub>
 </div>
 
 <br/>
@@ -49,41 +64,17 @@ Security and traffic teams face thousands of hours of unindexed surveillance vid
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/live_prompt_corridor_match.jpg" alt="Live Specific Prompt Match — Building Corridor" width="100%"/>
+      <img src="assets/traffic_violations_evidence.jpg" alt="Automated Traffic Violations Evidence" width="100%"/>
       <br/>
-      <sub><b>Specific Prompt #1:</b> Woman in black top &amp; grey skirt in corridor → <b>Top-1 Hit (00:03 · 287 ms)</b></sub>
+      <sub>Automated <b>Emergency-Lane Violations</b> with annotated evidence snapshots, vehicle class/color tags &amp; audit approval controls</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/live_prompt_negation_match.jpg" alt="Live Semantic Negation Match — Red car NOT white" width="100%"/>
+      <img src="assets/traffic_official_report.jpg" alt="Official Printable Traffic Report" width="100%"/>
       <br/>
-      <sub><b>Semantic Negation #2:</b> Red car NOT white on road → <b>Top-1 Hit (00:17 · 214 ms)</b></sub>
+      <sub><b>Official Printable Traffic Report</b> with corridor metrics, vehicle breakdown &amp; violation snapshots</sub>
     </td>
   </tr>
 </table>
-
-<br/>
-
-### Smart Traffic Profiling & Automated Violation Detection E2E
-
-<div align="center">
-  <img src="assets/traffic_overview_dashboard.jpg" alt="Ayn Al-Laith Smart Traffic Overview Dashboard" width="100%"/>
-  <br/>
-  <sub>Live Traffic Dashboard: <b>30 profiled vehicles</b> (Sedan 60%, Bike/Moto 27%, SUV 10%, Bus 3%) &amp; <b>15 automated violations</b></sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/traffic_violations_evidence.jpg" alt="Ayn Al-Laith Automated Traffic Violations Evidence" width="100%"/>
-  <br/>
-  <sub>Automated <b>Emergency-Lane Violations</b> with annotated evidence snapshots, vehicle class/color tags &amp; audit approval controls</sub>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/e2e_5_prompts_proof.jpg" alt="5 Specific Prompts Top-1 Matched Results" width="100%"/>
-</div>
 
 Validated end-to-end on real indoor building, street/pedestrian/cyclist, and traffic surveillance footage on local GPU hardware:
 - **5 / 5 Top-1 accuracy** across specific attribute, action, and semantic-negation Arabic queries.
